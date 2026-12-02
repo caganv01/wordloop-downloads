@@ -1,1 +1,102 @@
-# wordloop-downloads
+<div align="center">
+
+# WordLoop
+
+**Metni seç. Çevir. Kaydet. Kendi kelimelerinle tekrar yap.**
+
+Windows'ta çalışırken karşılaştığın kelimeleri çevir, hesabına kaydet ve telefonunda aynı hesapla tekrar et.
+
+[![Windows için indir — 64 bit kurulum dosyası](assets/windows-download.svg)](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-win-Setup.exe)
+
+**Windows 10 / 11 · 64 bit · Ücretsiz**
+
+[İndirme başlamadı mı? Sürüm sayfasını aç →](https://github.com/caganv01/wordloop-downloads/releases/latest)
+
+</div>
+
+---
+
+## 1. İndir ve kur
+
+1. Yukarıdaki **Windows için indir** düğmesine bas. GitHub hesabına giriş yapman gerekmez.
+2. İndirilen **WordLoop-win-Setup.exe** dosyasını aç.
+3. Kurulum tamamlandığında WordLoop açılır. Sonraki açılışlarda masaüstündeki veya Başlat menüsündeki **WordLoop** kısayolunu kullan.
+
+Ek bir .NET kurulumu ya da tarayıcı eklentisi gerekmez. Giriş, çeviri ve cihazlar arasında eşitleme için internet bağlantısı gerekir.
+
+> Sürüm sayfasından indiriyorsan **Assets** bölümündeki **WordLoop-win-Setup.exe** dosyasını seç. Diğer dosyalar uygulamanın güncelleme sistemi içindir. **Source code** dosyalarını indirmen gerekmez.
+
+## 2. Hesabına giriş yap
+
+- **İlk kez kullanıyorsan:** **Hesap oluştur** bölümünden kullanıcı adı ve şifre belirle. E-posta adresi istenmez.
+- **Daha önce hesap açtıysan:** **Giriş yap** bölümünde aynı kullanıcı adı ve şifreyi kullan. Her cihaz için yeni hesap oluşturma.
+- **Beni hatırla:** İşaretlersen oturumun sonraki açılışta hatırlanır. İşaretlemezsen programı tamamen kapatıp açtığında yeniden giriş yaparsın.
+
+Kullanıcı adı 3–24 karakterden oluşur: küçük harf, rakam veya alt çizgi. Örnek: **ahmet_01**. Şifre en az **8 karakter** olmalıdır. Kullanıcı adın zaten alınmışsa farklı bir ad seç; hesap sana aitse **Giriş yap** bölümünü kullan.
+
+## 3. İlk kelimeni kaydet
+
+1. Hesabına giriş yap ve ana ekranda **Çeviri açık** olduğunu kontrol et.
+2. Firefox gibi bir tarayıcıda normal bir sayfa aç. Bir kelimeye çift tıkla veya metni fareyle sürükleyerek seç.
+3. Seçimin yanında çıkan **Çevir** düğmesine bas.
+4. Çeviriyi gördüğünde **Kaydet** düğmesine bas.
+
+Kaydettiğin kelimeler **Bugün** ve **Paketler** bölümlerinde görünür. İlk kelime hemen **Paket 1**'e eklenir; 20 kelimenin dolmasını beklemen gerekmez. Kelimeler 20'lik paketler halinde düzenlenir. **+ Kelime ekle** ile kendin de ekleyebilir, istemediğin kelimeleri **Sil** ile kaldırabilirsin.
+
+Varsayılan çeviri, metnin dilini otomatik algılar ve Türkçeye çevirir. Çeviri kartının üstündeki dil adlarına tıklayarak Türkçe, İngilizce, Almanca ve Korece arasında yön seçebilirsin.
+
+## Telefonda nasıl devam ederim?
+
+Android uygulamasında **Giriş yap** bölümünü açıp bilgisayardaki kullanıcı adı ve şifreni kullan. Kaydettiğin kelimeler aynı hesaptan gelir; paketler üzerinden quiz çözebilirsin.
+
+**Android indirme bağlantısı henüz bu depoda yayımlanmadı.** Android sürümü şu aşamada test kullanıcılarıyla ayrıca paylaşılıyor. Yukarıdaki düğme Windows uygulamasını indirir.
+
+## Güncellemeler nasıl gelir?
+
+**Ayarlar → Güncellemeleri otomatik kontrol et** açıkken uygulama günde en fazla bir kez yeni sürüme bakar. Bu tercihi değiştirince **Kaydet**'e bas.
+
+İstediğin zaman **Ayarlar → Güncellemeleri denetle** ile kendin de kontrol edebilirsin. Yeni sürüm varsa **İndir ve güncelle** düğmesine basıp onay verirsin. Güncelleme tamamlanınca WordLoop yeniden açılır.
+
+**Sen başlatmadan güncelleme indirilmez veya kurulmaz.** Daha önce indirdiğin bir güncelleme de sonraki açılışta kendiliğinden kurulmaz. Hesabın ve kaydettiğin kelimeler korunur.
+
+## Kısa yardım
+
+<details>
+<summary><strong>Çevir düğmesi görünmüyor.</strong></summary>
+
+Önce hesabına giriş yaptığını ve **Çeviri açık** olduğunu kontrol et. **Ayarlar → Çevirinin kapalı olduğu programlar** listesinde kullandığın program varsa çeviriyi yeniden aç.
+
+Normal bir web sayfasındaki metni seçerek dene. Resmin içindeki yazılar, tarayıcının bazı özel sayfaları ve metin seçimini uygulamaya sunmayan programlarda düğme çıkmayabilir.
+
+</details>
+
+<details>
+<summary><strong>Pencereyi kapattım, program çalışmaya devam ediyor.</strong></summary>
+
+Pencereyi kapatınca WordLoop, saatin yanındaki simgeler bölümünde çalışmaya devam eder. Simge gizliyse yukarı okunu aç. WordLoop simgesine tıklayarak pencereyi tekrar açabilirsin.
+
+Tamamen kapatmak için simgeye sağ tıkla ve **Programı kapat** seçeneğini seç.
+
+</details>
+
+<details>
+<summary><strong>Windows kurulum sırasında uyarı gösteriyor.</strong></summary>
+
+Bu test sürümünün kurulum dosyası henüz kod imzalı değildir; Windows yayıncı veya uygulama itibarı uyarısı gösterebilir. Dosyayı bu sayfadaki resmi indirme bağlantısından aldığını kontrol et. **Windows Defender'ı kapatma.** İş bilgisayarın kurulumu engelliyorsa iş yerinin BT sorumlusuna danış.
+
+</details>
+
+<details>
+<summary><strong>Eski ZIP sürümünü kullanıyorum.</strong></summary>
+
+Saatin yanındaki WordLoop simgesine sağ tıklayıp **Programı kapat** seçeneğini seç. Bu sayfadaki kurulum dosyasını bir kez çalıştır. Sonrasında yeni WordLoop kısayolunu kullan. Hesabını yeniden oluşturman gerekmez.
+
+</details>
+
+## Hesabında hangi bilgiler tutulur?
+
+**Çevir** düğmesine bastığında seçtiğin metin çeviri hizmetine gönderilir. **Kaydet** dediğin kelimeler, metinler ve çevirileri hesabında tutulur; uygulamanın yöneticisi kaydettiğin içerikleri görebilir.
+
+---
+
+Bu depo WordLoop'un kurulum ve güncelleme dosyalarını dağıtmak içindir. **Mevcut sürüm test aşamasındadır.**
