@@ -8,7 +8,9 @@ Windows'ta çalışırken karşılaştığın kelimeleri çevir, hesabına kayde
 
 [![Windows için indir — 64 bit kurulum dosyası](assets/windows-download.svg)](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-win-Setup.exe)
 
-**Windows 10 / 11 · 64 bit · Ücretsiz**
+[![Android için indir — telefon kurulum dosyası](assets/android-download.svg)](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-Android.apk)
+
+**Windows ve Android · Ücretsiz · Test sürümü**
 
 [İndirme başlamadı mı? Sürüm sayfasını aç →](https://github.com/caganv01/wordloop-downloads/releases/latest)
 
@@ -18,13 +20,26 @@ Windows'ta çalışırken karşılaştığın kelimeleri çevir, hesabına kayde
 
 ## 1. İndir ve kur
 
+### Bilgisayar: Windows
+
 1. Yukarıdaki **Windows için indir** düğmesine bas. GitHub hesabına giriş yapman gerekmez.
 2. İndirilen **WordLoop-win-Setup.exe** dosyasını aç.
 3. Kurulum tamamlandığında WordLoop açılır. Sonraki açılışlarda masaüstündeki veya Başlat menüsündeki **WordLoop** kısayolunu kullan.
 
 Ek bir .NET kurulumu ya da tarayıcı eklentisi gerekmez. Giriş, çeviri ve cihazlar arasında eşitleme için internet bağlantısı gerekir.
 
-> Sürüm sayfasından indiriyorsan **Assets** bölümündeki **WordLoop-win-Setup.exe** dosyasını seç. Diğer dosyalar uygulamanın güncelleme sistemi içindir. **Source code** dosyalarını indirmen gerekmez.
+> Sürüm sayfasından indiriyorsan **Assets** bölümündeki **WordLoop-win-Setup.exe** dosyasını seç. Windows kurulumu için **Source code**, **.nupkg** veya **.json** dosyalarını indirmen gerekmez.
+
+### Telefon: Android
+
+1. Bu sayfayı telefonundaki tarayıcıdan aç ve yeşil **Android için indir** düğmesine dokun.
+2. İndirilen **WordLoop-Android.apk** dosyasını aç. İstersen tarayıcının **İndirilenler** bölümünden bulabilirsin.
+3. Telefonun bu tarayıcıdan uygulama kurmak için izin sorarsa Android'in gösterdiği izni inceleyip onayla; ardından **Yükle**'ye dokun. Menü adı telefonuna ve Android sürümüne göre değişebilir.
+4. Kurulum bitince **Aç**'a dokun ve bilgisayardaki hesabınla giriş yap.
+
+**Android 7 ve üzeri, 64 bit ARM telefonlar içindir.** Play Store dışında APK olarak dağıtılır; Google Play Protect'i kapatman gerekmez. İş veya okul telefonunda kurulum engelliyse cihaz yöneticine danış. **iPhone sürümü henüz yok.**
+
+Sürüm sayfasından indiriyorsan telefon için **WordLoop-Android.apk**, bilgisayar için **WordLoop-win-Setup.exe** seç.
 
 ## 2. Hesabına giriş yap
 
@@ -49,15 +64,23 @@ Varsayılan çeviri, metnin dilini otomatik algılar ve Türkçeye çevirir. Çe
 
 Android uygulamasında **Giriş yap** bölümünü açıp bilgisayardaki kullanıcı adı ve şifreni kullan. Kaydettiğin kelimeler aynı hesaptan gelir; paketler üzerinden quiz çözebilirsin.
 
-**Android indirme bağlantısı henüz bu depoda yayımlanmadı.** Android sürümü şu aşamada test kullanıcılarıyla ayrıca paylaşılıyor. Yukarıdaki düğme Windows uygulamasını indirir.
+Telefonda yeniden hesap oluşturma. Mevcut kullanıcı adı ve şifreni **Giriş yap** bölümüne yazman yeterlidir.
 
 ## Güncellemeler nasıl gelir?
+
+### Windows
 
 **Ayarlar → Güncellemeleri otomatik kontrol et** açıkken uygulama günde en fazla bir kez yeni sürüme bakar. Bu tercihi değiştirince **Kaydet**'e bas.
 
 İstediğin zaman **Ayarlar → Güncellemeleri denetle** ile kendin de kontrol edebilirsin. Yeni sürüm varsa **İndir ve güncelle** düğmesine basıp onay verirsin. Güncelleme tamamlanınca WordLoop yeniden açılır.
 
 **Sen başlatmadan güncelleme indirilmez veya kurulmaz.** Daha önce indirdiğin bir güncelleme de sonraki açılışta kendiliğinden kurulmaz. Hesabın ve kaydettiğin kelimeler korunur.
+
+### Android
+
+Telefonda uygulama içinden güncelleme denetleme henüz yok. Yeni Android sürümü yayımlandığında **Android için indir** düğmesinden yeni APK'yı indirip Android'in kurulum ekranından güncelleyebilirsin. Yeni yayın sürümleri aynı uygulama imzasını kullanır.
+
+Eski deneme APK'sı kuruluysa aşağıdaki açıklamayı kontrol et.
 
 ## Kısa yardım
 
@@ -83,6 +106,13 @@ Tamamen kapatmak için simgeye sağ tıkla ve **Programı kapat** seçeneğini s
 <summary><strong>Windows kurulum sırasında uyarı gösteriyor.</strong></summary>
 
 Bu test sürümünün kurulum dosyası henüz kod imzalı değildir; Windows yayıncı veya uygulama itibarı uyarısı gösterebilir. Dosyayı bu sayfadaki resmi indirme bağlantısından aldığını kontrol et. **Windows Defender'ı kapatma.** İş bilgisayarın kurulumu engelliyorsa iş yerinin BT sorumlusuna danış.
+
+</details>
+
+<details>
+<summary><strong>Telefonda eski deneme sürümü var; yeni APK yüklenmiyor.</strong></summary>
+
+İlk deneme APK'sı farklı bir geliştirme anahtarı kullanıyordu. Android, yeni yayın sürümünü bu deneme sürümünün üzerine kurmayı kabul etmeyebilir. **Kayıtlarının hesabına eşitlendiğini kontrol etmeden eski uygulamayı kaldırma.** Geçiş için uygulamanın yöneticisiyle görüş; kayıtlı hesabını yeniden oluşturman gerekmez.
 
 </details>
 
