@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="80" viewBox="0 0 360 80" role="img" aria-labelledby="title desc">
+  <title id="title">Windows için indir</title>
+  <desc id="desc">WordLoop 64 bit Windows kurulum dosyasını indir</desc>
+  <rect width="360" height="80" rx="14" fill="#0969da"/>
+  <g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 22v25m-8-8 8 8 8-8M21 53v5h22v-5"/>
+  </g>
+  <g fill="#fff" font-family="Segoe UI, Arial, sans-serif">
+    <text x="66" y="35" font-size="22" font-weight="700">Windows için indir</text>
+    <text x="67" y="57" font-size="13">64 bit · Kurulum dosyası</text>
+  </g>
+</svg>
