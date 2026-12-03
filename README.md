@@ -115,7 +115,7 @@ Eski deneme APK'sı kuruluysa aşağıdaki açıklamayı kontrol et.
 <details>
 <summary><strong>Çevir düğmesi görünmüyor.</strong></summary>
 
-Önce hesabına giriş yaptığını ve **Çeviri açık** olduğunu kontrol et. **Ayarlar → Çevirinin kapalı olduğu programlar** listesinde kullandığın program varsa çeviriyi yeniden aç.
+Önce hesabına giriş yaptığını ve **Çeviri açık** olduğunu kontrol et.
 
 Normal bir web sayfasındaki metni seçerek dene. Resmin içindeki yazılar, tarayıcının bazı özel sayfaları ve metin seçimini uygulamaya sunmayan programlarda düğme çıkmayabilir.
 
