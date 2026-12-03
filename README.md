@@ -37,7 +37,35 @@ Ek bir .NET kurulumu ya da tarayıcı eklentisi gerekmez. Giriş, çeviri ve cih
 3. Telefonun bu tarayıcıdan uygulama kurmak için izin sorarsa Android'in gösterdiği izni inceleyip onayla; ardından **Yükle**'ye dokun. Menü adı telefonuna ve Android sürümüne göre değişebilir.
 4. Kurulum bitince **Aç**'a dokun ve bilgisayardaki hesabınla giriş yap.
 
-**Android 7 ve üzeri, 64 bit ARM telefonlar içindir.** Play Store dışında APK olarak dağıtılır; Google Play Protect'i kapatman gerekmez. İş veya okul telefonunda kurulum engelliyse cihaz yöneticine danış. **iPhone sürümü henüz yok.**
+**Android 7 ve üzeri, 64 bit ARM telefonlar içindir.** İş veya okul telefonunda kurulum engelliyse cihaz yöneticine danış. **iPhone sürümü henüz yok.**
+
+> **Android indirme uyarısı**  
+> WordLoop, GitHub üzerinden APK olarak dağıtılıyor. Tarayıcın indirmeden önce uyarı gösterebilir veya Android ilk kurulumda tarayıcıya uygulama yükleme izni sorabilir. APK'yı bu sayfadaki resmi bağlantıdan indir ve Google Play Protect'i açık tut. Play Protect dosyayı zararlı olarak işaretlerse kurulumu durdur. [Google Play Protect hakkında](https://support.google.com/android/answer/2812853?hl=tr)
+
+<details>
+<summary><strong>APK'nın dosya özetini ve imzasını nasıl doğrularım?</strong></summary>
+
+İndirdiğin sürümün **Assets** bölümündeki `SHA256SUMS.txt` dosyasını aç. Windows'ta APK ile aynı klasörde PowerShell açıp şu komutu çalıştır. Çıkan değerin `WordLoop-Android.apk` satırıyla eşleşmesi gerekir.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\WordLoop-Android.apk
+```
+
+Android SDK Build Tools ile APK'nın imzasını kontrol edebilirsin.
+
+```text
+apksigner verify --print-certs WordLoop-Android.apk
+```
+
+WordLoop yayın sertifikasının SHA-256 parmak izi:
+
+```text
+db07bfa1ff6e048815ef92a6aeb547ff3f69ac557c8eb971a5d07156a8cbd6a7
+```
+
+Dosya özeti indirdiğin kopyanın yayımlanan dosyayla aynı olduğunu, imza ve parmak izi de dosyanın WordLoop yayın anahtarıyla imzalandığını doğrular. Bu kontroller uygulamanın davranışı hakkında güvenlik garantisi vermez. [APK imzasını doğrulama](https://developer.android.com/tools/apksigner)
+
+</details>
 
 Sürüm sayfasından indiriyorsan telefon için **WordLoop-Android.apk**, bilgisayar için **WordLoop-win-Setup.exe** seç.
 
@@ -78,7 +106,7 @@ Telefonda yeniden hesap oluşturma. Mevcut kullanıcı adı ve şifreni **Giriş
 
 ### Android
 
-Telefonda uygulama içinden güncelleme denetleme henüz yok. Yeni Android sürümü yayımlandığında **Android için indir** düğmesinden yeni APK'yı indirip Android'in kurulum ekranından güncelleyebilirsin. Yeni yayın sürümleri aynı uygulama imzasını kullanır.
+**Ayarlar → Güncellemeleri denetle** ile yeni sürüme bakabilirsin. Yeni sürüm varsa indirme düğmesi tarayıcıyı açar. İndirdiğin APK'yı açıp kurulumu Android'de onayla. **Android için indir** düğmesiyle de güncel APK'ya ulaşabilirsin.
 
 Eski deneme APK'sı kuruluysa aşağıdaki açıklamayı kontrol et.
 
