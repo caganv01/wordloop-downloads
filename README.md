@@ -8,7 +8,7 @@
 
 Metni seç, çevir ve kelimelerini kaydet. Aynı hesapla Windows ve Android’de tekrar et.
 
-[![Windows için indir](assets/windows-download.svg)](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-win-Setup.exe)
+[![Windows için indir](assets/windows-download.svg)](https://github.com/caganv01/wordloop-downloads/releases/download/v0.4.9/WordLoop-win-Setup.exe)
 [![Android için indir](assets/android-download.svg)](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-Android.apk)
 
 </div>
@@ -74,7 +74,7 @@ Her iki cihazda da **Ayarlar → Güncellemeleri denetle** yolunu kullan. İndir
 
 Select text, translate it, and save your words. Review them on Windows and Android using the same account.
 
-[Download for Windows](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-win-Setup.exe) · [Download for Android](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-Android.apk)
+[Download for Windows](https://github.com/caganv01/wordloop-downloads/releases/download/v0.4.9/WordLoop-win-Setup.exe) · [Download for Android](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-Android.apk)
 
 ### Download and install
 
