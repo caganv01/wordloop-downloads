@@ -1,3 +1,7 @@
+[Türkçe](#turkce) · [English](#english)
+
+<a id="turkce"></a>
+
 <div align="center">
 
 # WordLoop
@@ -63,3 +67,66 @@ Her iki cihazda da **Ayarlar → Güncellemeleri denetle** yolunu kullan. İndir
 - **APK’yı doğrulamak istiyorum** · Dosyanın SHA-256 özetini ve imzasını karşılaştırabilirsin. [APK doğrulama adımları](apk-dogrulama.md)
 
 Çevirmek istediğin metin çeviri hizmetine gönderilir. Kaydettiğin içerikler hesabında tutulur ve uygulama yöneticisi tarafından görülebilir.
+
+---
+
+## English
+
+Select text, translate it, and save your words. Review them on Windows and Android using the same account.
+
+[Download for Windows](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-win-Setup.exe) · [Download for Android](https://github.com/caganv01/wordloop-downloads/releases/latest/download/WordLoop-Android.apk)
+
+### Download and install
+
+#### Windows
+
+1. Click **Download for Windows**.
+2. Open **WordLoop-win-Setup.exe**. WordLoop launches when installation finishes.
+
+#### Android
+
+1. Tap **Download for Android** on your phone.
+2. Open **WordLoop-Android.apk** and tap **Install**.
+
+On your first download, your browser may display a warning, or Android may ask for permission to install the app.
+
+Windows requires a 64-bit PC. Android requires a 64-bit ARM phone running Android 7 or later. [Release files](https://github.com/caganv01/wordloop-downloads/releases/latest)
+
+### Create an account
+
+In the app, select **Hesap oluştur** (Create account) and choose a username and password. Select **Giriş yap** (Sign in) on both devices using the same account.
+
+### Save your first word
+
+#### On Windows
+
+1. Select a word on a web page with your mouse.
+2. Click **Çevir** (Translate) next to your selection.
+3. Once the translation appears, click **Kaydet** (Save). You can find the word in **Bugün** (Today) and **Paketler** (Packs).
+
+<img src="assets/windows-ceviri.png" width="450" alt="WordLoop Windows translation card showing the word serendipity, its Turkish translation, and the Save button">
+
+#### On Android
+
+1. Open the **Çevir** (Translate) tab in WordLoop. Type or paste a word.
+2. Tap **Çevir** (Translate), then **Kaydet** (Save).
+3. Open **Paketler** (Packs) to review your saved words and take a quiz.
+
+You can also press and hold text on a web page or in another app, then select **WordLoop ile çevir** (Translate with WordLoop) from the text selection menu.
+
+<img src="assets/android-ceviri.png" width="350" alt="WordLoop Android translation screen showing an English word, its Turkish translation, and the Save button">
+
+### Updates
+
+On either device, go to **Ayarlar → Güncellemeleri denetle** (Settings → Check for updates). Downloads and installation begin with your approval.
+
+- **Windows** · When an update is available, select **İndir ve güncelle** (Download and update). WordLoop reopens after installation.
+- **Android** · Tap the download button, open the APK, and confirm installation.
+
+### Quick help
+
+- **The Translate button does not appear on Windows** · Sign in and check that **Çeviri açık** (Translation on) is enabled. Try selecting text on a regular web page.
+- **WordLoop is missing from Android's text selection menu** · Use **Paylaş → WordLoop** (Share → WordLoop), or copy the text and paste it into the **Çevir** (Translate) screen.
+- **I want to verify the APK** · You can compare the file's SHA-256 hash and signing certificate. [APK verification steps](apk-verification.en.md)
+
+The text you translate is sent to the translation service. Saved content is stored in your account and can be viewed by the app administrator.
